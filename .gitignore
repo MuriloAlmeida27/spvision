@@ -1,0 +1,6 @@
+# Dados com placas de veículos: não versionar
+*.db
+*.sqlite
+.ipynb_checkpoints/
+.venv/
+__pycache__/
