@@ -14,4 +14,4 @@ export BD_INPUTS=/caminho/para/BD_Inputs_P1.db   # Windows (cmd): set BD_INPUTS=
 jupyter notebook notebooks/analise_treino_placas.ipynb
 ```
 
-A execução completa leva cerca de 5 minutos em 4 núcleos.
+A execução completa leva cerca de 6 minutos em 4 núcleos.
